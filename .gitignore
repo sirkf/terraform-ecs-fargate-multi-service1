@@ -1,0 +1,63 @@
+###############################################################################
+# Terraform
+###############################################################################
+
+# State files — contain sensitive data and resource IDs.
+# Never commit these. Use remote state (S3 backend) for team collaboration.
+**/*.tfstate
+**/*.tfstate.*
+
+# Terraform working directory — downloaded providers and modules.
+# Recreated automatically by "terraform init".
+**/.terraform/
+
+# Lock file — can be committed for consistency, but some teams exclude it.
+# Uncomment the next line if you don't want it tracked:
+# .terraform.lock.hcl
+
+# Variable values file — contains secrets like the MongoDB Atlas URI.
+# Use terraform.tfvars.example as a template instead.
+**/terraform.tfvars
+
+# Terraform plan output files
+**/*.tfplan
+
+# Crash log files
+**/crash.log
+**/crash.*.log
+
+# Override files — used for local-only overrides during development.
+**/override.tf
+**/override.tf.json
+**/*_override.tf
+**/*_override.tf.json
+
+# CLI config file
+.terraformrc
+terraform.rc
+
+###############################################################################
+# Node.js
+###############################################################################
+
+# Dependencies — recreated by "npm install"
+**/node_modules/
+
+###############################################################################
+# OS Files
+###############################################################################
+.DS_Store
+Thumbs.db
+
+###############################################################################
+# IDE Files
+###############################################################################
+.vscode/
+.idea/
+*.swp
+*.swo
+###############################################################################
+# Environment Files (contain secrets)
+###############################################################################
+env/backend.env
+env/mongo.env

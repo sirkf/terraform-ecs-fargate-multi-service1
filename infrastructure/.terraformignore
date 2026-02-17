@@ -1,0 +1,18 @@
+# .terraformignore — files excluded when uploading to Terraform Cloud/Enterprise.
+# Similar to .gitignore but specifically for Terraform remote operations.
+
+.git/
+.github/
+.vscode/
+.idea/
+
+# Documentation and project files (not needed for infrastructure deployment)
+README.md
+LICENSE
+docs/
+images/
+*.md
+
+# OS files
+.DS_Store
+Thumbs.db
